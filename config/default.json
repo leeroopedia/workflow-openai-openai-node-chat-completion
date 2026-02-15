@@ -1,0 +1,9 @@
+{
+  "model": "gpt-4o",
+  "temperature": 0.7,
+  "max_completion_tokens": 1024,
+  "system_prompt": "You are a helpful assistant.",
+  "timeout_ms": 60000,
+  "max_retries": 2,
+  "api": "chat_completions"
+}

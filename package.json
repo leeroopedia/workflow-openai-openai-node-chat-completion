@@ -1,0 +1,37 @@
+{
+  "name": "workflow-openai-openai-node-chat-completion",
+  "version": "1.0.0",
+  "description": "Generate text from OpenAI models using Chat Completions and Responses APIs with streaming and non-streaming modes",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node scripts/run.ts",
+    "start:stream": "ts-node scripts/run.ts --stream",
+    "start:responses": "ts-node scripts/run.ts --api responses",
+    "example:basic": "ts-node examples/basic_completion.ts",
+    "example:streaming": "ts-node examples/streaming_completion.ts",
+    "example:responses": "ts-node examples/responses_api.ts",
+    "example:conversation": "ts-node examples/multi_turn_conversation.ts",
+    "lint": "eslint src/ scripts/ examples/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "openai",
+    "chat-completion",
+    "gpt",
+    "llm",
+    "streaming",
+    "responses-api",
+    "typescript"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  }
+}
